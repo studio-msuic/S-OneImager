@@ -1,10 +1,10 @@
-**日本語** | [English](README.en.md)
+**English** | [日本語](README.ja.md)
 
-# S-OneImager 利用ガイド
+# S-OneImager guide
 
-USB 内の S-OneImager フォルダーから起動してください。保存先にはディスクの内容や回復キーが残る場合があります。
+Run S-OneImager from a USB drive to copy the computer’s internal disks to that same drive with one click.
 
-- [操作マニュアル](Manual.md)
-- [よくある質問](FAQ.md)
-- [更新履歴・SHA-256](../CHANGELOG.md)
-- [ダウンロードページに戻る](../README.md)
+- [User manual](Manual.md)
+- [Frequently asked questions](FAQ.md)
+- [Changelog and SHA-256](../CHANGELOG.md)
+- [Download the app](../README.md)

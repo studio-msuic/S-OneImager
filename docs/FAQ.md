@@ -1,21 +1,21 @@
-**日本語** | [English](FAQ.en.md)
+**English** | [日本語](FAQ.ja.md)
 
-# S-OneImager よくある質問
+# S-OneImager FAQ
 
-### ZIP を展開しても EXE がありません
+### Why is there no executable in the ZIP file?
 
-[本体の 7z をダウンロード](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.5/S-OneImager_v1.0.5_win64_20261220_4.7z)し、7-Zip などで全体を展開してください。実行ファイルだけを移動すると起動できません。
+[Download the .7z application archive](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.5/S-OneImager_v1.0.5_win64_20261220_4.7z) and extract the entire folder with a tool such as 7-Zip. Keep the executable with its supporting files.
 
-### 「USB から起動してください」と表示されます
+### Why does the app ask me to run it from USB?
 
-パソコン側に展開したファイルを起動していないか確認します。フォルダーごと USB に入れ、USB 内の実行ファイルを開いてください。
+Copy the whole extracted folder to the USB drive. Open the executable on that drive, not the copy on your PC.
 
-### 空き容量が足りません
+### Why is there too little free space?
 
-圧縮前の容量で判定します。BitLocker の対象分も考慮して、より大きな USB に替えてください。
+The check uses uncompressed capacity and includes additional space for BitLocker volumes. Use a larger drive.
 
-### 黄色や赤の表示で終了しました
+### The result is yellow or red. What should I do?
 
-正常に完了したと判断せず、画面の指示を記録して担当者に連絡してください。赤の表示では電源を切らないでください。
+Record the message and contact the person who supplied the USB drive. Do not assume the copy is complete. Keep the computer on if the screen is red or the message asks you to do so.
 
-[トップに戻る](../README.md)
+[User manual](Manual.md) · [Back to downloads](../README.md)
