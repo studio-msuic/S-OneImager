@@ -1,0 +1,42 @@
+{
+  "ja": {
+    "voice": "Microsoft Haruka Desktop",
+    "done": "保全が完了しました",
+    "done_name": "{name} の保全が完了しました",
+    "acquired": "保全が完了しました。続けて検証しています",
+    "acquired_name": "{name} の保全が完了しました。続けて検証しています",
+    "verified": "検証が完了しました。一致しています",
+    "verified_name": "{name} の検証が完了しました。一致しています",
+    "batch_ok": "一括検証が終わりました。すべて一致しています",
+    "batch_ng": "一括検証が終わりました。確認が必要なものがあります",
+    "warn": "保全が完了しました。注意事項があります。結果を確認してください",
+    "warn_name": "{name} の保全が完了しました。注意事項があります。結果を確認してください",
+    "fail": "保全は終わりましたが、検証が一致しませんでした。結果を確認してください",
+    "fail_name": "{name} の保全は終わりましたが、検証が一致しませんでした。結果を確認してください",
+    "cancel": "保全を中止しました",
+    "cancel_name": "{name} の保全を中止しました",
+    "incomplete": "保全が完了しませんでした。結果を確認してください",
+    "incomplete_name": "{name} の保全が完了しませんでした。結果を確認してください",
+    "dest_slow": "保存先の書き込みが追いついていません。保存先を2台にしてやり直すと、早く終わる見込みです。画面を確認してください"
+  },
+  "en": {
+    "voice": "Microsoft Zira Desktop",
+    "done": "Acquisition is complete.",
+    "done_name": "Acquisition of {name} is complete.",
+    "acquired": "Acquisition is complete. Verification is running.",
+    "acquired_name": "Acquisition of {name} is complete. Verification is running.",
+    "verified": "Verification is complete. The image matches.",
+    "verified_name": "Verification of {name} is complete. The image matches.",
+    "batch_ok": "Batch verification is complete. All images match.",
+    "batch_ng": "Batch verification is complete. Some images need checking.",
+    "warn": "Acquisition is complete, with warnings. Please check the results.",
+    "warn_name": "Acquisition of {name} is complete, with warnings. Please check the results.",
+    "fail": "Acquisition has finished, but verification failed. Please check the results.",
+    "fail_name": "Acquisition of {name} has finished, but verification failed. Please check the results.",
+    "cancel": "Acquisition was cancelled.",
+    "cancel_name": "Acquisition of {name} was cancelled.",
+    "incomplete": "Acquisition did not complete. Please check the results.",
+    "incomplete_name": "Acquisition of {name} did not complete. Please check the results.",
+    "dest_slow": "The destination cannot keep up. Restarting with two destinations should finish sooner. Please check the screen."
+  }
+}

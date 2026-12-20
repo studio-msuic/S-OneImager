@@ -1,0 +1,63 @@
+# S-Imager build / test environment (Python 3.12.10, 64-bit Windows).
+# These exact versions built the release and passed the test suite (2026-10-21).
+# Install without dependency resolution (pyaff4 0.34 pins outdated dependencies):
+#   py -3.12 -m venv .venv
+#   .\.venv\Scripts\python -m pip install --no-deps -r requirements.lock.txt
+# s_imager.spec stops the build when the installed versions differ from this file.
+# Update a version only after re-running the full test suite and the release checks.
+
+# GUI / Windows
+PySide6-Essentials==6.11.2
+PySide6-Addons==6.11.2
+shiboken6==6.11.2
+pywin32==312
+pywin32-ctypes==0.2.3
+psutil==7.2.2
+
+# image formats and verification readers
+libewf-python==20240506
+pyaff4==0.34
+pytsk3==20260715
+lz4==4.4.5
+cramjam==2.12.1
+python-snappy==0.7.3
+
+# pyaff4 dependencies
+rdflib==7.6.0
+pyparsing==3.3.3
+intervaltree==3.2.1
+sortedcontainers==2.4.0
+expiringdict==1.2.2
+future==1.0.0
+six==1.17.0
+PyYAML==6.0.3
+python-dateutil==2.9.0.post0
+pytz==2026.3.post1
+tzlocal==5.4.4
+tzdata==2026.4
+html5lib==1.1
+webencodings==0.6.1
+aes-keywrap==17.12.1
+cryptography==50.0.1
+cffi==2.1.1
+pycparser==3.0
+hexdump==3.3
+passlib==1.7.4
+pycryptodome==3.23.0
+pycryptoplus==0.0.1
+PyNaCl==1.6.2
+setuptools==80.10.2
+
+# build
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.7
+altgraph==0.17.5
+pefile==2024.8.26
+packaging==26.3
+
+# test
+pytest==9.1.1
+iniconfig==2.3.0
+pluggy==1.6.0
+Pygments==2.21.0
+colorama==0.4.6

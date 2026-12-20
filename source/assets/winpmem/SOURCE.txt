@@ -1,0 +1,23 @@
+WinPmem (Velocidex/WinPmem) bundled for S-Imager memory acquisition.
+
+File     : winpmem_mini_x64_rc2.exe
+Release  : v4.0.rc1 ("Release 4.0 RC2", published 2020-10-12; the latest non-pre-release of the project)
+URL      : https://github.com/Velocidex/WinPmem/releases/download/v4.0.rc1/winpmem_mini_x64_rc2.exe
+SHA-256  : a4d516b6fcaf3b5b1d4ee709ce86f8eabf1d8028b3a83101479b7568b933d21b
+Size     : 527640 bytes
+Banner   : "Winpmem - A memory imager for windows." Version 2.0.1 Oct 13 2020 (x64, embedded driver 2.0.1)
+Signature: Authenticode valid, CN=Velocidex Innovations (Sectigo RSA Code Signing CA)
+License  : Apache License 2.0 (see LICENSE in this folder; copied from
+           https://raw.githubusercontent.com/Velocidex/WinPmem/master/LICENSE)
+Source   : https://github.com/Velocidex/WinPmem
+Obtained : 2026-10-03 (unmodified; checked with `-h` only, no acquisition run on the build machine)
+
+How S-Imager uses it (2026-10-12 onward)
+  The EXE is never executed.  S-Imager reads the 64-bit driver from the EXE's resources
+  (type "FILE", id 104) as data, checks its SHA-256, registers it as service "SImagerPmem"
+  and reads physical memory through \.\pmem itself.  winpmem_mini would stop and delete a
+  service named "pmem", which is Windows' own persistent memory disk driver (upstream issue #53).
+Driver   : resource FILE/104, 46520 bytes, version 2.0.1
+Driver SHA-256 : b1b866f7cf86bd2bbbd8beca081e9df836911d938fd129cd615cfcb04399212b
+Driver signature: Authenticode valid, CN=Binalyze LLC (checked 2026-10-12)
+Interface: kernel/userspace_interface/{ctl_codes.h,winpmem_shared.h} at tag v4.0.rc1
