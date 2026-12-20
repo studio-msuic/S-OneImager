@@ -24,7 +24,7 @@ Choose the **.7z** file for the application. GitHub’s “Download ZIP” and �
 
 [User manual](docs/Manual.md) · [FAQ](docs/FAQ.md)
 
-![Start screen with example disk counts and sizes (Japanese interface)](images/screen.png)
+![Start screen with example disk counts and capacities](images/screen-en.png)
 
 ## Report a bug
 
