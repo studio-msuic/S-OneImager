@@ -1,0 +1,33 @@
+name: Bug report
+description: Report a problem with S-OneImager in English.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Remove personal details, device identifiers, paths, passwords, recovery keys and case data. Redact screenshots and never attach raw logs or disk images.
+  - type: input
+    id: version
+    attributes:
+      label: S-OneImager version and build
+      placeholder: Enter unknown if unsure
+  - type: input
+    id: environment
+    attributes:
+      label: Windows version and device type
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Describe the stage, what you did and how often the problem occurs.
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result and error message
+      description: Include any status color and remove sensitive information.
+    validations:
+      required: true
