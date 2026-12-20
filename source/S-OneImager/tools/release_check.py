@@ -121,6 +121,8 @@ def check(dist: str) -> list[str]:
     from build_deps import gpl_qt_files
     for rel in gpl_qt_files(dist):
         problems.append(f"Qt の GPL v3 だけで提供されている部品が同梱されています: {rel}")
+    from release_privacy import privacy_problems
+    problems.extend(privacy_problems(dist))
     for rel in files_with_home_path(dist):
         problems.append(f"ビルドした PC のユーザーフォルダのパスが入っています: {rel}")
     return problems
