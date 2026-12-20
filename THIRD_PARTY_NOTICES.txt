@@ -1,0 +1,184 @@
+﻿S-One Imager - third-party software notices
+Copyright (c) 2026 msuic
+
+S-One Imager は Apache License 2.0（LICENSE.txt）で配布しています。同梱している第三者のソフトウェアと、その許諾文の場所は次のとおりです。
+S-One Imager is distributed under the Apache License 2.0 (LICENSE.txt). The third-party software it bundles is listed below; the license texts are in the licenses folder.
+
+Software under the LGPL (Qt / PySide6, FFmpeg, libewf, talloc) is used as separate replaceable files (DLL / .pyd). The complete source code of these components and of The Sleuth Kit is available at the addresses given for each entry.
+
+* aes-keywrap 17.12.1
+    License: MIT
+    Texts:   licenses/aes-keywrap-17.12.1
+
+* cffi 2.1.1
+    License: MIT-0
+    Texts:   licenses/cffi-2.1.1
+
+* cramjam 2.12.1
+    License: MIT License
+    Texts:   licenses/cramjam-2.12.1
+
+* cryptography 50.0.1
+    License: Apache-2.0 OR BSD-3-Clause
+    Texts:   licenses/cryptography-50.0.1
+
+* expiringdict 1.2.2
+    License: Apache 2
+    Texts:   licenses/expiringdict-1.2.2
+
+* future 1.0.0
+    License: MIT
+    Texts:   licenses/future-1.0.0
+
+* hexdump 3.3
+    License: Public Domain
+    Texts:   licenses/hexdump-3.3
+
+* html5lib 1.1
+    License: MIT License
+    Texts:   licenses/html5lib-1.1
+
+* intervaltree 3.2.1
+    License: Apache-2.0
+    Texts:   licenses/intervaltree-3.2.1
+
+* libewf-python 20240506
+    License: GNU Lesser General Public License v3 or later (LGPLv3+)
+    Copyright: Copyright (C) 2006-2024, Joachim Metz
+    Texts:   licenses/libewf-python-20240506
+    Source:  libewf-python 20240506: https://files.pythonhosted.org/packages/3e/ff/b66e4b9dcaabf9c0a02aeaaea74d4649b34f2a89e456b531b6e40ea2a8fb/libewf-python-20240506.tar.gz
+
+* lz4 4.4.5
+    License: BSD License
+    Texts:   licenses/lz4-4.4.5
+
+* passlib 1.7.4
+    License: BSD
+    Texts:   licenses/passlib-1.7.4
+
+* psutil 7.2.2
+    License: BSD-3-Clause
+    Texts:   licenses/psutil-7.2.2
+
+* pyaff4 0.34
+    License: Apache License
+    Texts:   licenses/pyaff4-0.34
+
+* pycparser 3.0
+    License: BSD-3-Clause
+    Texts:   licenses/pycparser-3.0
+
+* pycryptodome 3.23.0
+    License: BSD, Public Domain
+    Texts:   licenses/pycryptodome-3.23.0
+
+* pycryptoplus 0.0.1
+    License: MIT
+    Texts:   licenses/pycryptoplus-0.0.1
+
+* PyNaCl 1.6.2
+    License: Apache-2.0
+    Texts:   licenses/PyNaCl-1.6.2
+
+* pyparsing 3.3.3
+    License: MIT
+    Texts:   licenses/pyparsing-3.3.3
+
+* PySide6_Addons 6.11.2
+    License: LGPL-3.0-only (Qt for Python is also offered under GPL and commercial terms; this distribution uses LGPL-3.0)
+    Copyright: Copyright (C) The Qt Company Ltd. and other contributors.
+    Texts:   licenses/PySide6_Addons-6.11.2
+    Source:  PySide6 / shiboken6 6.11.2: https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.2-src/pyside-setup-everywhere-src-6.11.2.tar.xz
+    Source:  Qt 6.11.2: https://download.qt.io/official_releases/qt/6.11/6.11.2/single/qt-everywhere-src-6.11.2.tar.xz
+    Source:  Third-party code inside Qt (licenses and copyright notices): https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+* PySide6_Essentials 6.11.2
+    License: LGPL-3.0-only (Qt for Python is also offered under GPL and commercial terms; this distribution uses LGPL-3.0)
+    Copyright: Copyright (C) The Qt Company Ltd. and other contributors.
+    Texts:   licenses/PySide6_Essentials-6.11.2
+    Source:  PySide6 / shiboken6 6.11.2: https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.2-src/pyside-setup-everywhere-src-6.11.2.tar.xz
+    Source:  Qt 6.11.2: https://download.qt.io/official_releases/qt/6.11/6.11.2/single/qt-everywhere-src-6.11.2.tar.xz
+    Source:  Third-party code inside Qt (licenses and copyright notices): https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+* python-dateutil 2.9.0.post0
+    License: Dual License
+    Texts:   licenses/python-dateutil-2.9.0.post0
+
+* python-snappy 0.7.3
+    License: BSD
+    Texts:   licenses/python-snappy-0.7.3
+
+* pytsk3 20260715
+    License: Apache-2.0 (bindings); The Sleuth Kit: IBM Public License 1.0 or Common Public License 1.0; talloc: LGPL-3.0
+    Copyright: talloc: Copyright (C) Andrew Tridgell 2004-2005, Stefan Metzmacher 2006
+    Texts:   licenses/pytsk3-20260715
+    Source:  pytsk3 20260715 (includes The Sleuth Kit 4.15.0 and talloc): https://files.pythonhosted.org/packages/74/c2/3e8a2f00ffbe7024c5fd706694f85f8cc2eaaade9de2d8f220b13cb5971e/pytsk3-20260715.tar.gz
+    Source:  The Sleuth Kit 4.15.0: https://github.com/sleuthkit/sleuthkit/releases/tag/sleuthkit-4.15.0
+
+* pytz 2026.3.post1
+    License: MIT
+    Texts:   licenses/pytz-2026.3.post1
+
+* pywin32 312
+    License: PSF
+    Texts:   licenses/pywin32-312
+
+* PyYAML 6.0.3
+    License: MIT
+    Texts:   licenses/PyYAML-6.0.3
+
+* rdflib 7.6.0
+    License: BSD-3-Clause
+    Texts:   licenses/rdflib-7.6.0
+
+* setuptools 80.10.2
+    License: MIT
+    Texts:   licenses/setuptools-80.10.2
+
+* shiboken6 6.11.2
+    License: LGPL-3.0-only (Qt for Python is also offered under GPL and commercial terms; this distribution uses LGPL-3.0)
+    Copyright: Copyright (C) The Qt Company Ltd. and other contributors.
+    Texts:   licenses/shiboken6-6.11.2
+    Source:  PySide6 / shiboken6 6.11.2: https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.2-src/pyside-setup-everywhere-src-6.11.2.tar.xz
+
+* six 1.17.0
+    License: MIT
+    Texts:   licenses/six-1.17.0
+
+* sortedcontainers 2.4.0
+    License: Apache 2.0
+    Texts:   licenses/sortedcontainers-2.4.0
+
+* tzdata 2026.4
+    License: Apache-2.0
+    Texts:   licenses/tzdata-2026.4
+
+* tzlocal 5.4.4
+    License: MIT
+    Texts:   licenses/tzlocal-5.4.4
+
+* webencodings 0.6.1
+    License: BSD License
+    Texts:   licenses/webencodings-0.6.1
+
+* Python 3.12.10
+    License: PSF-2.0 (the file also covers OpenSSL, libffi, bzip2 and the other libraries of the Windows build)
+    Texts:   licenses/Python-3.12.10
+
+* FFmpeg (built by The Qt Company for Qt Multimedia) avcodec-61.dll, avformat-61.dll, avutil-59.dll, swresample-5.dll, swscale-8.dll
+    License: LGPL-2.1-or-later
+    Copyright: Copyright (C) 2000-2026 FFmpeg Project
+    Texts:   licenses/FFmpeg
+    Source:  https://ffmpeg.org/releases/ (7.1 series; libavcodec 61.19)
+    Source:  Third-party code inside Qt (licenses and copyright notices): https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+* WinPmem (driver read from winpmem_mini_x64_rc2.exe) v4.0.rc1
+    License: Apache-2.0
+    Texts:   _internal/assets/winpmem
+    Source:  https://github.com/Velocidex/WinPmem
+
+* Microsoft Visual C++ Redistributable / Universal C Runtime (VCRUNTIME140*.dll, MSVCP140*.dll, ucrtbase.dll, api-ms-win-*.dll)
+    License: Microsoft redistributable files (Visual Studio / Windows SDK terms)
+
+* PyInstaller bootloader
+    License: GPL-2.0-or-later with the bootloader exception (no conditions on the bundled program)
