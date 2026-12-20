@@ -1,35 +1,37 @@
-**日本語** | [English](README.en.md)
+**English** | [日本語](README.ja.md)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg"><img src="images/logo.svg" width="168" alt="Studio MSUIC"></picture>
 
 # S-OneImager
 
-USB から起動し、ボタンひとつで内蔵ディスクのコピーを同じ USB に保存します。
+Run S-OneImager from a USB drive to copy the computer’s internal disks to that same drive with one click.
 
-[![Windows 64 ビット版をダウンロード](images/download.svg)](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.5/S-OneImager_v1.0.5_win64_20261220_4.7z)
+[![Download for Windows 64-bit](images/download-en.svg)](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.5/S-OneImager_v1.0.5_win64_20261220_4.7z)
 
-**[本体を直接ダウンロード（7z・44.2 MB）](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.5/S-OneImager_v1.0.5_win64_20261220_4.7z)**　·　v1.0.5 ビルド4　·　[リリース詳細](https://github.com/studio-msuic/S-OneImager/releases/tag/v1.0.5)
+**[Download the Windows 64-bit app (.7z)](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.5/S-OneImager_v1.0.5_win64_20261220_4.7z)** · v1.0.5 · Build 4 · 44.2 MB
 
-「Code → Download ZIP」や「Source code」は公開資料のアーカイブです。アプリの起動には上の **7z** をお使いください。
+[Release notes](https://github.com/studio-msuic/S-OneImager/releases/tag/v1.0.5) · [Changelog and SHA-256](CHANGELOG.md)
 
-## はじめに
+Choose the **.7z** file for the application. GitHub’s “Download ZIP” and “Source code” archives contain public repository materials only.
 
-1. 内蔵ディスクの合計容量以上の空きがある USB を準備してください。BitLocker ボリュームがある場合は、その容量も加算します。
-2. 7z を展開し、**S-OneImager フォルダーごと** USB にコピーします。USB 内の **S-OneImager.exe** を開きます。
-3. 台数と容量を確認し、「ディスクの完全コピーを作成します」を押します。処理中は USB を抜かず、終了時の表示を確認してください。
+## Getting started
 
-> コピーには個人情報、復号されたデータや回復キーが含まれる場合があります。許可された端末のみを対象にし、保存先を厳重に管理してください。実機での検証範囲は[使い方の末尾](docs/Manual.md)をご確認ください。
+1. Allow enough free space on the USB drive for the full capacity of all internal disks, plus the size of any BitLocker volumes.
+2. Extract the archive and copy the entire **S-OneImager** folder to the USB drive. Open **S-OneImager.exe** from that drive.
+3. Check the disk count and capacities. Press the copy button. Leave the drive connected through verification and follow the final on-screen instructions.
 
-[操作マニュアル](docs/Manual.md)　·　[よくある質問](docs/FAQ.md)　·　[更新履歴と SHA-256](CHANGELOG.md)
+> Only copy systems you have permission to access. Secure the USB drive. It may contain personal data, decrypted files and recovery keys. See [testing limitations](docs/Manual.md#testing-limitations) before use.
 
-![USB から起動したときの開始画面（台数と容量は表示例）](images/screen.png)
+[User manual](docs/Manual.md) · [FAQ](docs/FAQ.md)
 
-## 不具合の報告
+![Start screen with example disk counts and sizes (Japanese interface)](images/screen.png)
 
-[GitHub Issues で報告する](https://github.com/studio-msuic/S-OneImager/issues/new/choose)（公開）
+## Report a bug
 
-個人情報、シリアル番号、パスワード、回復キー、調査データや未編集のログは投稿しないでください。
+[GitHub Issues](https://github.com/studio-msuic/S-OneImager/issues/new/choose) (public, choose **Bug report**)
 
-## 配布条件
+Keep names, serial numbers, passwords, recovery keys, case data and unedited logs out of reports. Redact sensitive details in screenshots.
 
-本リポジトリは実行ファイルの配布と利用案内用です。アプリ本体のソースコードは公開していません。自作プログラム部分には [Apache License 2.0](LICENSE) が適用されます。[著作権表示](NOTICE) と [第三者ソフトウェアの一覧](THIRD_PARTY_NOTICES.txt) をご確認ください。同梱部品の許諾文は展開後の `licenses` など、一覧に記載の場所にあります。
+## Distribution and licensing
+
+This repository distributes the application and its documentation. The application source code is private. The original software is licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) and [third-party notices](THIRD_PARTY_NOTICES.txt). The archive includes license texts in `licenses` and the other locations listed in the notices.
