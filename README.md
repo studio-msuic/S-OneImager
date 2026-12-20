@@ -1,3 +1,5 @@
+**日本語** | [English](README.en.md)
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg"><img src="images/logo.svg" width="168" alt="Studio MSUIC"></picture>
 
 # S-OneImager

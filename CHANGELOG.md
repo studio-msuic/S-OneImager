@@ -1,3 +1,5 @@
+**日本語** | [English](CHANGELOG.en.md)
+
 # S-OneImager 更新履歴
 
 ## [v1.0.5 ビルド4](https://github.com/studio-msuic/S-OneImager/releases/tag/v1.0.5)
