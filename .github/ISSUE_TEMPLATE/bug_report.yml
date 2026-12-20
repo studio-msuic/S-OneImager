@@ -1,0 +1,25 @@
+name: 不具合報告
+description: S-OneImager の動作で困ったことを報告します。
+title: "[不具合] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **ここでの投稿は公開されます。** パスワード、回復キー、個人情報、端末の識別番号、ファイルパス、コピーしたデータやログ原文を掲載しないでください。
+  - type: input
+    id: environment
+    attributes:
+      label: S-OneImager と Windows のバージョン
+      placeholder: 不明なら「不明」
+  - type: textarea
+    id: steps
+    attributes:
+      label: 発生した場面と手順
+      description: USB からの起動時、コピー中、照合中など、どの段階で発生したかをお知らせください。
+  - type: textarea
+    id: actual
+    attributes:
+      label: 画面の表示と実際の動作
+      description: 期待していた動作と、表示の色やメッセージを機密情報を除いてご記入ください。
+    validations:
+      required: true
