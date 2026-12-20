@@ -6,9 +6,9 @@
 
 USB から起動し、ボタンひとつで内蔵ディスクのコピーを同じ USB に保存します。
 
-[![Windows 64 ビット版をダウンロード](images/download.svg)](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.5/S-OneImager_v1.0.5_win64_20261220_4.7z)
+[![Windows 64 ビット版をダウンロード](images/download.svg)](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.6/S-OneImager_v1.0.6_win64_20261221.7z)
 
-**[本体を直接ダウンロード（7z・44.2 MB）](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.5/S-OneImager_v1.0.5_win64_20261220_4.7z)**　·　v1.0.5 ビルド4　·　[リリース詳細](https://github.com/studio-msuic/S-OneImager/releases/tag/v1.0.5)
+**[本体を直接ダウンロード（7z・44.2 MB）](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.6/S-OneImager_v1.0.6_win64_20261221.7z)**　·　v1.0.6（20261221）　·　[リリース詳細](https://github.com/studio-msuic/S-OneImager/releases/tag/v1.0.6)　·　[ソースコード](source/)
 
 「Code → Download ZIP」や「Source code」は公開資料のアーカイブです。アプリの起動には上の **7z** をお使いください。
 
@@ -32,4 +32,4 @@ USB から起動し、ボタンひとつで内蔵ディスクのコピーを同�
 
 ## 配布条件
 
-本リポジトリは実行ファイルの配布と利用案内用です。アプリ本体のソースコードは公開していません。自作プログラム部分には [Apache License 2.0](LICENSE) が適用されます。[著作権表示](NOTICE) と [第三者ソフトウェアの一覧](THIRD_PARTY_NOTICES.txt) をご確認ください。同梱部品の許諾文は展開後の `licenses` など、一覧に記載の場所にあります。
+本リポジトリは実行ファイルの配布、利用案内とソースコードの公開用です。ソースコードは [source](source/) フォルダにあります。S-OneImager が使う S-Imager の取得エンジンも含めています。自作プログラム部分には [Apache License 2.0](LICENSE) が適用されます。[著作権表示](NOTICE) と [第三者ソフトウェアの一覧](THIRD_PARTY_NOTICES.txt) をご確認ください。同梱部品の許諾文は展開後の `licenses` など、一覧に記載の場所にあります。

@@ -4,7 +4,7 @@
 
 ### Why is there no executable in the ZIP file?
 
-[Download the .7z application archive](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.5/S-OneImager_v1.0.5_win64_20261220_4.7z) and extract the entire folder with a tool such as 7-Zip. Keep the executable with its supporting files.
+[Download the .7z application archive](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.6/S-OneImager_v1.0.6_win64_20261221.7z) and extract the entire folder with a tool such as 7-Zip. Keep the executable with its supporting files.
 
 ### Why does the app ask me to run it from USB?
 

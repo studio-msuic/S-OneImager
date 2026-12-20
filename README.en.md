@@ -6,11 +6,11 @@
 
 Run S-OneImager from a USB drive to copy the computer’s internal disks to that same drive with one click.
 
-[![Download for Windows 64-bit](images/download-en.svg)](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.5/S-OneImager_v1.0.5_win64_20261220_4.7z)
+[![Download for Windows 64-bit](images/download-en.svg)](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.6/S-OneImager_v1.0.6_win64_20261221.7z)
 
-**[Download the Windows 64-bit app (.7z)](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.5/S-OneImager_v1.0.5_win64_20261220_4.7z)** · v1.0.5 · Build 4 · 44.2 MB
+**[Download the Windows 64-bit app (.7z)](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.6/S-OneImager_v1.0.6_win64_20261221.7z)** · v1.0.6 · 20261221 · 44.2 MB
 
-[Release notes](https://github.com/studio-msuic/S-OneImager/releases/tag/v1.0.5) · [Changelog and SHA-256](CHANGELOG.md)
+[Release notes](https://github.com/studio-msuic/S-OneImager/releases/tag/v1.0.6) · [Changelog and SHA-256](CHANGELOG.md) · [Source code](source/)
 
 Choose the **.7z** file for the application. GitHub’s “Download ZIP” and “Source code” archives contain public repository materials only.
 
@@ -34,4 +34,4 @@ Keep names, serial numbers, passwords, recovery keys, case data and unedited log
 
 ## Distribution and licensing
 
-This repository distributes the application and its documentation. The application source code is private. The original software is licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) and [third-party notices](THIRD_PARTY_NOTICES.txt). The archive includes license texts in `licenses` and the other locations listed in the notices.
+This repository distributes the application, its documentation and its source code. The source code is in the [source](source/) folder, together with the S-Imager acquisition engine files that S-OneImager uses. The original software is licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) and [third-party notices](THIRD_PARTY_NOTICES.txt). The archive includes license texts in `licenses` and the other locations listed in the notices.

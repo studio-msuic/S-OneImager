@@ -4,7 +4,7 @@
 
 ### ZIP を展開しても EXE がありません
 
-[本体の 7z をダウンロード](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.5/S-OneImager_v1.0.5_win64_20261220_4.7z)し、7-Zip などで全体を展開してください。実行ファイルだけを移動すると起動できません。
+[本体の 7z をダウンロード](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.6/S-OneImager_v1.0.6_win64_20261221.7z)し、7-Zip などで全体を展開してください。実行ファイルだけを移動すると起動できません。
 
 ### 「USB から起動してください」と表示されます
 
