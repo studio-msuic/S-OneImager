@@ -1,4 +1,4 @@
-[日本語](CHANGELOG.md) | **English**
+**English** | [日本語](CHANGELOG.ja.md)
 
 # S-OneImager changelog
 
@@ -15,4 +15,4 @@ In PowerShell, run the following command in the download folder and compare the 
 Get-FileHash -Algorithm SHA256 .\S-OneImager_v1.0.5_win64_20261220_4.7z
 ```
 
-[Back to downloads](README.en.md)
+[Back to downloads](README.md)

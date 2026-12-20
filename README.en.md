@@ -1,4 +1,4 @@
-[日本語](README.md) | **English**
+**English** | [日本語](README.ja.md)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg"><img src="images/logo.svg" width="168" alt="Studio MSUIC"></picture>
 
@@ -10,7 +10,7 @@ Run S-OneImager from a USB drive to copy the computer’s internal disks to that
 
 **[Download the Windows 64-bit app (.7z)](https://github.com/studio-msuic/S-OneImager/releases/download/v1.0.5/S-OneImager_v1.0.5_win64_20261220_4.7z)** · v1.0.5 · Build 4 · 44.2 MB
 
-[Release notes](https://github.com/studio-msuic/S-OneImager/releases/tag/v1.0.5) · [Changelog and SHA-256](CHANGELOG.en.md)
+[Release notes](https://github.com/studio-msuic/S-OneImager/releases/tag/v1.0.5) · [Changelog and SHA-256](CHANGELOG.md)
 
 Choose the **.7z** file for the application. GitHub’s “Download ZIP” and “Source code” archives contain public repository materials only.
 
@@ -20,9 +20,9 @@ Choose the **.7z** file for the application. GitHub’s “Download ZIP” and �
 2. Extract the archive and copy the entire **S-OneImager** folder to the USB drive. Open **S-OneImager.exe** from that drive.
 3. Check the disk count and capacities. Press the copy button. Leave the drive connected through verification and follow the final on-screen instructions.
 
-> Only copy systems you have permission to access. Secure the USB drive. It may contain personal data, decrypted files and recovery keys. See [testing limitations](docs/Manual.en.md#testing-limitations) before use.
+> Only copy systems you have permission to access. Secure the USB drive. It may contain personal data, decrypted files and recovery keys. See [testing limitations](docs/Manual.md#testing-limitations) before use.
 
-[User manual](docs/Manual.en.md) · [FAQ](docs/FAQ.en.md)
+[User manual](docs/Manual.md) · [FAQ](docs/FAQ.md)
 
 ![Start screen with example disk counts and sizes (Japanese interface)](images/screen.png)
 
