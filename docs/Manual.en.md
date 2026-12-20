@@ -1,4 +1,4 @@
-[日本語](Manual.md) | **English**
+**English** | [日本語](Manual.ja.md)
 
 # S-OneImager user manual
 
@@ -63,4 +63,4 @@ Tests on December 18, 2026 used simulated disk lists for selection, capacity and
 
 Before relying on a deployment, use a non-evidence test PC and a USB drive with sufficient space. Review included and excluded disks, verify that each E01 passes verification and compare the BitLocker plan with the actual output and recovery files.
 
-[FAQ](FAQ.en.md) · [Back to downloads](../README.en.md)
+[FAQ](FAQ.md) · [Back to downloads](../README.md)

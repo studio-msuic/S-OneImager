@@ -1,4 +1,4 @@
-[日本語](FAQ.md) | **English**
+**English** | [日本語](FAQ.ja.md)
 
 # S-OneImager FAQ
 
@@ -18,4 +18,4 @@ The check uses uncompressed capacity and includes additional space for BitLocker
 
 Record the message and contact the person who supplied the USB drive. Do not assume the copy is complete. Keep the computer on if the screen is red or the message asks you to do so.
 
-[User manual](Manual.en.md) · [Back to downloads](../README.en.md)
+[User manual](Manual.md) · [Back to downloads](../README.md)
