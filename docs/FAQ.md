@@ -1,3 +1,5 @@
+**日本語** | [English](FAQ.en.md)
+
 # S-OneImager よくある質問
 
 ### ZIP を展開しても EXE がありません
